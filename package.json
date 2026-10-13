@@ -27,7 +27,7 @@
 		"eslint": "9.39.5",
 		"eslint-webpack-plugin": "6.0.0",
 		"fancy-log": "^2.0.0",
-		"fontaine": "1.0.0",
+		"fontaine": "1.0.1",
 		"fontverter": "^2.0.0",
 		"glob": "13.0.6",
 		"globals": "^17.0.0",
