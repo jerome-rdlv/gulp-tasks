@@ -4179,24 +4179,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano-preset-default@npm:^9.5.0":
-  version: 9.6.0
-  resolution: "cssnano-preset-default@npm:9.6.0"
+"cssnano-preset-default@npm:^9.6.0":
+  version: 9.8.0
+  resolution: "cssnano-preset-default@npm:9.8.0"
   dependencies:
     browserslist: "npm:^4.29.3"
     cssnano-utils: "npm:^9.0.0"
     postcss-calc: "npm:^11.2.2"
     postcss-colormin: "npm:^9.0.8"
-    postcss-convert-values: "npm:^9.0.9"
+    postcss-convert-values: "npm:^9.1.0"
     postcss-discard-comments: "npm:^9.0.8"
     postcss-discard-duplicates: "npm:^9.0.7"
     postcss-discard-empty: "npm:^9.0.8"
     postcss-discard-overridden: "npm:^9.0.6"
     postcss-merge-longhand: "npm:^9.4.0"
-    postcss-merge-rules: "npm:^9.1.4"
+    postcss-merge-rules: "npm:^9.1.5"
     postcss-minify-font-values: "npm:^9.0.9"
     postcss-minify-gradients: "npm:^9.0.8"
-    postcss-minify-params: "npm:^9.0.8"
+    postcss-minify-params: "npm:^9.1.0"
     postcss-minify-selectors: "npm:^9.0.8"
     postcss-normalize-charset: "npm:^9.0.6"
     postcss-normalize-display-values: "npm:^9.0.7"
@@ -4205,16 +4205,15 @@ __metadata:
     postcss-normalize-string: "npm:^9.0.7"
     postcss-normalize-timing-functions: "npm:^9.0.7"
     postcss-normalize-unicode: "npm:^9.1.1"
-    postcss-normalize-url: "npm:^9.0.7"
+    postcss-normalize-url: "npm:^10.0.0"
     postcss-normalize-whitespace: "npm:^9.0.8"
     postcss-ordered-values: "npm:^9.0.9"
     postcss-reduce-initial: "npm:^9.0.7"
     postcss-reduce-transforms: "npm:^9.0.6"
-    postcss-svgo: "npm:^9.0.6"
     postcss-unique-selectors: "npm:^9.0.6"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/16ad5bbe5f08aa38bf549e366283e43605baed8a466ed9cfe905782989868591e73f359e5ce21edd6578dc4982237c8f964b24b9c2d6d8e3b0e1b5bf315ea47a
+  checksum: 10c0/e8d5c0cbe7cde5e5f1a2737a314fbe2b97b421694082a76ea74a828bb4494db391ce58a9529361d16653421a4619c0b22f010e7902aa7aeddedde61e26d22635
   languageName: node
   linkType: hard
 
@@ -4229,14 +4228,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:9.5.0":
-  version: 9.5.0
-  resolution: "cssnano@npm:9.5.0"
+"cssnano@npm:9.6.0":
+  version: 9.6.0
+  resolution: "cssnano@npm:9.6.0"
   dependencies:
-    cssnano-preset-default: "npm:^9.5.0"
+    cssnano-preset-default: "npm:^9.6.0"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/2f8a912e2771c771b7bc4ac07d5e74862d7c3d50d26039b414e72c9419cc618d41aae229246162b6aed878a4a2f6493a94843e5a827e83c17c2fdce873c8f5c0
+  checksum: 10c0/1b7b3ccd964db1a7cad7fd2c40c5e2c8f1bd208068f927869dcb47e0899bf9e208a6cb13eb486f862bd0509df8da1e810d771ad3497c1a06f809442873fe2580
   languageName: node
   linkType: hard
 
@@ -6476,7 +6475,7 @@ __metadata:
     critical: "npm:9.0.0"
     css-font-face-src: "npm:2.1.0"
     css-mediaquery: "npm:0.1.2"
-    cssnano: "npm:9.5.0"
+    cssnano: "npm:9.6.0"
     eslint: "npm:9.39.5"
     eslint-plugin-compat: "npm:7.0.2"
     eslint-webpack-plugin: "npm:6.0.0"
@@ -8871,15 +8870,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-convert-values@npm:^9.0.9":
-  version: 9.0.9
-  resolution: "postcss-convert-values@npm:9.0.9"
+"postcss-convert-values@npm:^9.1.0":
+  version: 9.1.0
+  resolution: "postcss-convert-values@npm:9.1.0"
   dependencies:
     browserslist: "npm:^4.29.3"
     cssnano-utils: "npm:^9.0.0"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/febf9f4f5a1de507ec3241aba897f7abb33247cb1e1d7ab0607b228dd06c73b1ad6c6a8d25660e174b83b6fe15b3cdd48357a8ab2252aa6737342415eebb8ec8
+  checksum: 10c0/6eeeec4ddd5baab3316ee2235e7a468ded7639e9a7ece958e9c2a451c552d378699b78d99e60fb517b47b981bafe0726b6451186f222d033fc0c67b31815b313
   languageName: node
   linkType: hard
 
@@ -9108,9 +9107,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-merge-rules@npm:^9.1.4":
-  version: 9.1.4
-  resolution: "postcss-merge-rules@npm:9.1.4"
+"postcss-merge-rules@npm:^9.1.5":
+  version: 9.1.5
+  resolution: "postcss-merge-rules@npm:9.1.5"
   dependencies:
     "@csstools/css-tokenizer": "npm:^4.0.2"
     browserslist: "npm:^4.29.3"
@@ -9119,7 +9118,7 @@ __metadata:
     postcss-minify-selectors: "npm:^9.0.8"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/e4987c216c884d7e279558d155c0b360f6ca42de152365064a34a899e119333a93dcd901d46339d77a1ff5e962a704108d9c81b9cd8f11c65b868a20935a6054
+  checksum: 10c0/a4cd911cc56b917ea571c3add78916f3e24767b4166449eca0502a3b198a782da889ab212564b862af27121d5012af7989d148ca2ad9d437358ca33cecf701af
   languageName: node
   linkType: hard
 
@@ -9148,15 +9147,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-minify-params@npm:^9.0.8":
-  version: 9.0.8
-  resolution: "postcss-minify-params@npm:9.0.8"
+"postcss-minify-params@npm:^9.1.0":
+  version: 9.1.0
+  resolution: "postcss-minify-params@npm:9.1.0"
   dependencies:
     browserslist: "npm:^4.29.3"
     cssnano-utils: "npm:^9.0.0"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/5655e95455bff034df9402cd98276b5d3437e9506dba13e4b28cf6e5fdee86475a90b8d27f3c481b3080f6a2cf55d05688536c91f3985884ac7797caa54f5a69
+  checksum: 10c0/742100feb1c1ce76cbacbf113e32b70683d55c0df804a6f930264fe73c11e6e2831d1a263a85eeb53a07a901b8adbf6f526e5215188e85308c2155208e8d114e
   languageName: node
   linkType: hard
 
@@ -9266,15 +9265,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-normalize-url@npm:^9.0.7":
-  version: 9.0.7
-  resolution: "postcss-normalize-url@npm:9.0.7"
+"postcss-normalize-url@npm:^10.0.0":
+  version: 10.0.0
+  resolution: "postcss-normalize-url@npm:10.0.0"
   dependencies:
     "@csstools/css-tokenizer": "npm:^4.0.2"
     cssnano-utils: "npm:^9.0.0"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10c0/0275bfb92ee2a0b90697f0081c8a9113c2113aeec1bf3ae68b9a057bc4638bd2462069ebc8f96835a1c1460a0483bb2821d42a2d4d7e0eac68ad4189df0babc7
+  checksum: 10c0/8509156247077fdcde67c4a9e1286fc84951e54a373860b0abb38b6c6dbbba804ad2f3e05e131c7eb264235b1e160466f0794fcb56ac3efc5c8e721753405774
   languageName: node
   linkType: hard
 
@@ -9499,19 +9498,6 @@ __metadata:
     cssesc: "npm:^3.0.0"
     util-deprecate: "npm:^1.0.2"
   checksum: 10c0/fc8279859896b96ef25b24d0289b2bfff7bce6647b247aa983939ff872e226663788d1ea57bddf9d1695119c071e5cdcb8b2a364ed4313502efe4b0319879154
-  languageName: node
-  linkType: hard
-
-"postcss-svgo@npm:^9.0.6":
-  version: 9.0.6
-  resolution: "postcss-svgo@npm:9.0.6"
-  dependencies:
-    "@csstools/css-tokenizer": "npm:^4.0.2"
-    cssnano-utils: "npm:^9.0.0"
-    svgo: "npm:^4.1.0"
-  peerDependencies:
-    postcss: ^8.5.29
-  checksum: 10c0/8cd9419b28a47c940bd47ff7bfc68bea71724b54e1d51f613a5fb20cb5f85a766861a29c8313796cad95943806d4dbc3e36761a5b52f2bb6aed5ea63d3a8ca81
   languageName: node
   linkType: hard
 
@@ -10856,7 +10842,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svgo@npm:4.1.0, svgo@npm:^4.1.0":
+"svgo@npm:4.1.0":
   version: 4.1.0
   resolution: "svgo@npm:4.1.0"
   dependencies:
