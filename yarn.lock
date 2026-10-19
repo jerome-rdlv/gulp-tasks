@@ -1199,10 +1199,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capsizecss/metrics@npm:4.3.0":
-  version: 4.3.0
-  resolution: "@capsizecss/metrics@npm:4.3.0"
-  checksum: 10c0/94d90f8ea4e00bb13a1280428b075caa5bdb1f04fdd4d34200d9a3f3b532c8f1167da38667eb0898fef0b4e95b9929c24ff19ee96c28352b81df6b146ba9ea77
+"@capsizecss/metrics@npm:4.4.0":
+  version: 4.4.0
+  resolution: "@capsizecss/metrics@npm:4.4.0"
+  checksum: 10c0/f7eb67ba2f8a45ed1fc62d86a18ad26dea5f0dcdee08d59f901d6d8e4b5ed7f5960b7503314b3c0c3ad36da6cbafd0c5b3c9076e672224fe4231e343d1bf4b8c
   languageName: node
   linkType: hard
 
@@ -6464,7 +6464,7 @@ __metadata:
     "@babel/eslint-parser": "npm:7.29.9"
     "@babel/eslint-plugin": "npm:8.0.6"
     "@babel/preset-env": "npm:8.0.7"
-    "@capsizecss/metrics": "npm:4.3.0"
+    "@capsizecss/metrics": "npm:4.4.0"
     "@capsizecss/unpack": "npm:4.0.1"
     "@gulpjs/to-absolute-glob": "npm:^4.0.0"
     anymatch: "npm:^3.1.3"
