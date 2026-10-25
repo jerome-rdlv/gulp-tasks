@@ -5728,9 +5728,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fontaine@npm:1.0.1":
-  version: 1.0.1
-  resolution: "fontaine@npm:1.0.1"
+"fontaine@npm:1.0.2":
+  version: 1.0.2
+  resolution: "fontaine@npm:1.0.2"
   dependencies:
     "@capsizecss/unpack": "npm:^4.0.0"
     css-tree: "npm:^3.1.0"
@@ -5741,7 +5741,7 @@ __metadata:
   peerDependenciesMeta:
     postcss:
       optional: true
-  checksum: 10c0/77f38f5a0ab94485574cbda258c463eb8999180c17e503c9bab6da70c3e51875e5d0353dda9c790be1b71140a520c0516633fc3d4545ac434d6a266cceb45b09
+  checksum: 10c0/bad00fe0d2b3a8650e649ca4dbc31c81b1a229d5c06840a004c67321f5e78e3e9b829268c80fd8d94901b06096f0be080e2a1e1e52b35bd70002550bfc93a315
   languageName: node
   linkType: hard
 
@@ -6435,7 +6435,7 @@ __metadata:
     eslint-plugin-compat: "npm:7.0.2"
     eslint-webpack-plugin: "npm:6.0.0"
     fancy-log: "npm:^2.0.0"
-    fontaine: "npm:1.0.1"
+    fontaine: "npm:1.0.2"
     fontverter: "npm:^2.0.0"
     glob: "npm:13.0.6"
     glob-parent: "npm:6.0.2"
