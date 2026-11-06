@@ -6518,7 +6518,7 @@ __metadata:
     vinyl-named: "npm:1.1.0"
     vinyl-sourcemaps-apply: "npm:0.2.1"
     webpack: "npm:5.112.2"
-    webpack-bundle-analyzer: "npm:5.4.0"
+    webpack-bundle-analyzer: "npm:5.4.1"
     webpack-stream: "npm:7.0.0"
     yargs: "npm:18.2.0"
   peerDependencies:
@@ -11409,9 +11409,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack-bundle-analyzer@npm:5.4.0":
-  version: 5.4.0
-  resolution: "webpack-bundle-analyzer@npm:5.4.0"
+"webpack-bundle-analyzer@npm:5.4.1":
+  version: 5.4.1
+  resolution: "webpack-bundle-analyzer@npm:5.4.1"
   dependencies:
     "@discoveryjs/json-ext": "npm:^0.6.3"
     acorn: "npm:^8.0.4"
@@ -11425,7 +11425,7 @@ __metadata:
     ws: "npm:^8.19.0"
   bin:
     webpack-bundle-analyzer: lib/bin/analyzer.js
-  checksum: 10c0/9378e00bc8be067f695d68bbb92ca9f40c890d3efeb790c2323c476492bf93d5ab3aa2ea8f17d4ae4cad3a7c773c300ae3d6b3ed9522a5a54724e297606f88da
+  checksum: 10c0/95595874de4dec3a8dd0217aea5e01d5a015378ae1f9fc28a4b70353eb0ccb6ca117933e5b45b8df08ab8185c84eef275d2ef27ae80c728d86088c5b8ae8f371
   languageName: node
   linkType: hard
 
