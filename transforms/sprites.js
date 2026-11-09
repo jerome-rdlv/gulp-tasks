@@ -28,7 +28,7 @@ module.exports = function (sources) {
 				return;
 			}
 
-			const atts = ['viewBox', 'preserveAspectRatio', 'width', 'height'];
+			const atts = ['viewBox', 'preserveAspectRatio', 'width', 'height', 'fill'];
 
 			const sprite = new jsdom('<svg xmlns="http://www.w3.org/2000/svg"/>', {
 				contentType: 'image/svg+xml',
