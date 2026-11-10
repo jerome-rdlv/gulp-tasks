@@ -65,7 +65,7 @@
 		"vinyl-named": "1.1.0",
 		"vinyl-sourcemaps-apply": "0.2.1",
 		"webpack": "5.112.2",
-		"webpack-bundle-analyzer": "5.4.1",
+		"webpack-bundle-analyzer": "5.4.2",
 		"webpack-stream": "7.0.0"
 	},
 	"devDependencies": {
