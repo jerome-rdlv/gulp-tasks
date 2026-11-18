@@ -5762,12 +5762,12 @@ __metadata:
   linkType: hard
 
 "fontverter@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "fontverter@npm:2.0.0"
+  version: 2.1.0
+  resolution: "fontverter@npm:2.1.0"
   dependencies:
     wawoff2: "npm:^2.0.0"
     woff2sfnt-sfnt2woff: "npm:^1.0.0"
-  checksum: 10c0/372f272fca749814594874050ef019e26741c85553b6b1ccf1490477d2f0a303869c35e95650b68866a138b60e0ec7baa2a1113d640ce54fd15a621a5ed35d2a
+  checksum: 10c0/e3fc43d9e040569a5425d386be2107d91bc51a865dee980dae57b4234e0109ddc3899588972cfb6afb1714dd43a86d2b0c3282702bbf18137ba6097541454364
   languageName: node
   linkType: hard
 
