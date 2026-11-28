@@ -3920,9 +3920,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"critical@npm:9.0.0":
-  version: 9.0.0
-  resolution: "critical@npm:9.0.0"
+"critical@npm:9.1.0":
+  version: 9.1.0
+  resolution: "critical@npm:9.1.0"
   dependencies:
     css-tree: "npm:^3.1.0"
     lightningcss: "npm:^1.30.0"
@@ -3937,7 +3937,7 @@ __metadata:
       optional: true
   bin:
     critical: ./cli.js
-  checksum: 10c0/0a453b8cbc724cef822593dea2f52f0a7b5f93fdaf8f1d1cf7096fbae6fcfbf6305ae5ecc9cb28705edc862e1c11ba9530f5c7c9fad8a8168fc2723778c23633
+  checksum: 10c0/e41ac08887ad9e0c97d8465e393c6cfe408198f25a0f695ea11263d56df34ce5711eac6200c7404544ba6adbc4674370718d091fb0fba0d30772aa2dda38cb7a
   languageName: node
   linkType: hard
 
@@ -6380,7 +6380,7 @@ __metadata:
     babel-plugin-polyfill-corejs3: "npm:^1.0.0"
     browser-sync: "npm:3.0.4"
     characterset: "npm:2.0.0"
-    critical: "npm:9.0.0"
+    critical: "npm:9.1.0"
     css-font-face-src: "npm:2.1.0"
     css-mediaquery: "npm:0.1.2"
     cssnano: "npm:9.9.0"
