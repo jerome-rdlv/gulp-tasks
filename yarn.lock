@@ -10646,11 +10646,11 @@ __metadata:
   linkType: hard
 
 "through2@npm:^5.0.0":
-  version: 5.0.12
-  resolution: "through2@npm:5.0.12"
+  version: 5.0.13
+  resolution: "through2@npm:5.0.13"
   dependencies:
     readable-stream: "npm:^4.7.0"
-  checksum: 10c0/3eb2035132e74c68f154d0ff76fa829ad850e8391fba5638332c4b0229bf781c66846adfb3f776a05543b67419ec494356a177a70efd80b78722289d013485ed
+  checksum: 10c0/9a36706603cd51fecff61022fd2cc2817672518bf94bb75c10df7d4bda5b7ba4759a8d9646a4c195cf894489a54170001f61900ca6b9b817c366ea44683a036d
   languageName: node
   linkType: hard
 
