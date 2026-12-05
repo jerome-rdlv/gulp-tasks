@@ -6466,7 +6466,7 @@ __metadata:
     gulp-terser: "npm:2.1.0"
     jsdom: "npm:31.0.1"
     lodash: "npm:4.18.1"
-    magic-regexp: "npm:0.11.2"
+    magic-regexp: "npm:0.11.3"
     mime-types: "npm:^3.0.0"
     mustache: "npm:4.2.0"
     plugin-error: "npm:2.0.1"
@@ -7726,15 +7726,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-regexp@npm:0.11.2":
-  version: 0.11.2
-  resolution: "magic-regexp@npm:0.11.2"
+"magic-regexp@npm:0.11.3":
+  version: 0.11.3
+  resolution: "magic-regexp@npm:0.11.3"
   dependencies:
     magic-string: "npm:^1.1.0"
     regexp-tree: "npm:^0.1.27"
     type-level-regexp: "npm:~0.1.17"
     unplugin: "npm:^3.3.0"
-  checksum: 10c0/c9f1a4ff781466644277dcb834b2b1292a131d99265e5234425ca7202d5c1df181c53672ffaa7c4ecf4a0f2a4ac08e6d8e02279a7247b799c4ce85dfaac0684f
+  peerDependencies:
+    "@babel/parser": ^7.28.0
+  peerDependenciesMeta:
+    "@babel/parser":
+      optional: true
+  checksum: 10c0/13bff827ec15c8d571f9cc23c298ebe54f219d84ff0b28ebe07bd5e3f2d537c8c1fb0068247be30165a8f3bb4915b62cea7be18e78255cbf5233aef0f74a7ea4
   languageName: node
   linkType: hard
 
