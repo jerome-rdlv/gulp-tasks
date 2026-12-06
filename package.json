@@ -11,8 +11,8 @@
 	"pm": "yarn",
 	"packageManager": "yarn@4.19.0+sha512.2cb9e5a36f7f11f2bc6ff444830d87368d419e0d83b6a0fb6077d3e6fed0f476c9514dff4ba4d84b049bd34ef32954e550f264ad2fbbfebcba6c89e869530bba",
 	"dependencies": {
-		"@babel/core": "8.1.4",
-		"@babel/preset-env": "8.1.4",
+		"@babel/core": "8.1.5",
+		"@babel/preset-env": "8.1.5",
 		"@capsizecss/metrics": "4.5.0",
 		"@capsizecss/unpack": "4.0.1",
 		"@gulpjs/to-absolute-glob": "^4.0.0",
@@ -69,8 +69,8 @@
 		"webpack-stream": "7.0.0"
 	},
 	"devDependencies": {
-		"@babel/eslint-parser": "8.1.2",
-		"@babel/eslint-plugin": "8.1.0",
+		"@babel/eslint-parser": "8.1.5",
+		"@babel/eslint-plugin": "8.1.5",
 		"babel-loader": "10.1.1",
 		"eslint-plugin-compat": "7.0.2",
 		"glob-parent": "7.0.0",
