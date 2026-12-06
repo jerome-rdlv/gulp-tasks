@@ -6477,7 +6477,7 @@ __metadata:
     postcss-value-parser: "npm:4.2.0"
     sass: "npm:^1.105.0"
     sass-embedded: "npm:1.108.2"
-    subset-font: "npm:2.9.0"
+    subset-font: "npm:2.10.0"
     svgo: "npm:4.1.0"
     through2: "npm:^5.0.0"
     ufo: "npm:1.6.4"
@@ -10491,14 +10491,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"subset-font@npm:2.9.0":
-  version: 2.9.0
-  resolution: "subset-font@npm:2.9.0"
+"subset-font@npm:2.10.0":
+  version: 2.10.0
+  resolution: "subset-font@npm:2.10.0"
   dependencies:
     fontverter: "npm:^2.0.0"
     harfbuzzjs: "npm:^1.6.1"
     p-limit: "npm:^3.1.0"
-  checksum: 10c0/23f772b3e836ef1298f6d1218744733f7dd8c581ee2d85ecfb68acddadc98029b31bc44b148216468ac5b5c26120c681517db1a055c44c595eee7a84a136732e
+  checksum: 10c0/83b92cf1ce1b253fa30e69ae08a8fee45f4d130d33b75948cd3ec42be15a5ca7471f8412770a7a2972ff082f9eb1d09751c0c3db62311fd18b2f3b758810dc82
   languageName: node
   linkType: hard
 
