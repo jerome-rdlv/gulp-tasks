@@ -56,7 +56,7 @@
 		"postcss-value-parser": "4.2.0",
 		"sass": "^1.105.0",
 		"sass-embedded": "1.108.2",
-		"subset-font": "2.9.0",
+		"subset-font": "2.10.0",
 		"svgo": "4.1.0",
 		"through2": "^5.0.0",
 		"ufo": "1.6.4",
